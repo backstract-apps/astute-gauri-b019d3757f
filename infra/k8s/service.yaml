@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: astute-gauri-b019d3757f-srv
+spec:
+  selector:
+    app: astute-gauri-b019d3757f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
